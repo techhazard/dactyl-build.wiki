@@ -4,4 +4,4 @@ For all eight columns for my index-, middle- and ringfinger I have chosen the Ch
 For all four columns for my pinkies I have chosen the Cherry MX blue switch.
 For the thumb clusters I have chosen a mixture between Cherry MX white and blue switches.
 
-[[Here is an image to clarify|link-to-image]]
+(!)[[Here is an image to clarify|images/Dactyl-layout-coloured.jpg]]
