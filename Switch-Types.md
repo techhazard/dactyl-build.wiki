@@ -1,0 +1,1 @@
+I have chosen three clicky switches for different parts of the keyboard
