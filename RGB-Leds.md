@@ -15,6 +15,6 @@ I now have thought of a possible workaround (which requires quite a lot of extra
 
 ## Programmable
 I eventually want to make the LEDs programmable.
-It might even be possible to have the keyboard work with the driver that @ccMSC wrote for the Corsair keyboards.
+It might even be possible to have the keyboard work with [the driver that ccMSC wrote for the Corsair keyboards](https://github.com/ccMSC/ckb).
 I think the implemetation of a device in `/dev` where colour patterns can be written to is very elegant. 
 [See here](http://forum.corsair.com/v3/showthread.php?t=133929&p=738580)
