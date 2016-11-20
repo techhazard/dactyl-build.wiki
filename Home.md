@@ -10,10 +10,10 @@ The desired features of the keyboard:
 - [kennykaye's wrist rest](https://www.reddit.com/r/MechanicalKeyboards/comments/4xdxgz/modified_dactyl_in_progress/)
 - [[custom switch layout|Switch-Types]]; mixture of blues, greens and whites
 - [[built-in bluetooth|Bluetooth]]
-- [[built-in USB hub|USB-hub]] for mouse maybe even USB sticks / game controllers
-- RGB leds, programmable
+- [[built-in USB hub|USB-hub]] for a mouse. Maybe even for USB sticks / game controllers
+- RGB leds, eventually programmable
 
 
 # other possible features
-- layout toggle (qwerty/dvorak/custom?)
+- layout toggle (qwerty/dvorak/other?)
 - dual kb layout (two halves work independently)
