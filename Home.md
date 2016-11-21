@@ -16,7 +16,7 @@ Then I got numerous ideas to add to the base dactyl, such as bluetooth and RGB l
 - [[built-in bluetooth|Bluetooth]]
 - [[built-in USB hub|USB-hub]] for a mouse. Maybe even for USB sticks / game controllers
 - [[RGB leds, eventually programmable|RGB-Leds]]
-- Keyboard controllers programmed in [rust](https://www.rust-lang.org)
+- [[Keyboard controllers|Keyboard-Controllers]] programmed in [rust](https://www.rust-lang.org)
 
 ### Other possible features
 - layout toggle (qwerty/dvorak/other?)
