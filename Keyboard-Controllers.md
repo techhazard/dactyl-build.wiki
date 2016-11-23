@@ -18,3 +18,5 @@ Therefore I aim to build this in rust instead of C.
 <http://disconnected.systems/posts/bare-metal-rust-on-the-teensy-3.1/>
 
 <https://github.com/mdaffin/teensy-3-rust>
+
+<https://obdev.at/products/vusb/prjhid.html>
