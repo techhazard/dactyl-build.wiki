@@ -33,6 +33,9 @@ or use serial / remote debugging
 #### using [the driver that ccMSC wrote for the Corsair keyboards](https://github.com/ccMSC/ckb).
 - https://github.com/Geal/nom (might not work due to nostd)
 
-
 #### porting keyboard driver/interface
 - https://github.com/jameysharp/corrode
+
+#### teensy 3 manual
+- reference manual: https://www.pjrc.com/teensy/K20P64M72SF1RM.pdf
+- electrical spec: https://www.pjrc.com/teensy/K20P64M72SF1.pdf
