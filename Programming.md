@@ -1,18 +1,35 @@
 # Programming
 Here are general ideas I have about programming the keyboard
 
+## Ideas
 
 ### Language: rust
 For as much safety as possible
+also, I like the language
 
 ### Functional
-though purely functional will be impossible, I would like to have most functions be as pure as possible;
+Though purely functional will be impossible, I would like to have most functions be as pure as possible
 
 ### Debugging
-send debug output to pc as keyboard presses  
+Send debug output to pc as keyboard presses  
 or use serial / remote debugging
 
-### Resources
+### Regarding built-in processor features
+Hardware destribed in the reference manual
+
+#### Wathdog (3.3.11)
+In [minimal-embedded-rust](https://github.com/cbiffle/minimal-embedded-rust) the `panic!` is implemented as literally `loop {}` ([no, really!](https://github.com/cbiffle/minimal-embedded-rust/blob/master/src/main.rs)) 
+[I found out that the chip has a watchdog](#link-to-daiary-2017-12-27) and I thought that I might use it to reset the device on a panic
+
+#### Interrupt controller (3.2.2)
+Possibly use each keypress as interrupt. Works best if everything is functional.
+
+#### System mode controller (3.3.2)
+set power mode or suspend device entirely
+use as much as possible to save power
+
+
+## Resources
 #### to build upon
 - https://github.com/cbiffle/minimal-embedded-rust
 - https://github.com/thiagopnts/rustico
