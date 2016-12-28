@@ -49,6 +49,7 @@ use as much as possible to save power
 - [alexchandel/keystroke-rs](https://github.com/alexchandel/keystroke-rs)
 - [alexchandel/keystroke-rs](https://github.com/alexchandel/keystroke-rs) check the pull-requests
 - [dcuddeback/libusb-rs](https://github.com/dcuddeback/libusb-rs) requires libusb, so that's a maybe
+- [robigalia](https://robigalia.org/) but it most likely won't compile out-of-the-way for ARM and it's likely to be too big
 
 #### using [the driver that ccMSC wrote for the Corsair keyboards](https://github.com/ccMSC/ckb).
 - [Geal/nom](https://github.com/Geal/nom) might not work due to nostd so I might need to fork and remove all std stuff (if any)
