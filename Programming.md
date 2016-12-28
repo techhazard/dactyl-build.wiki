@@ -18,8 +18,8 @@ or use serial / remote debugging
 Hardware destribed in the reference manual
 
 #### Wathdog (3.3.11)
-In [minimal-embedded-rust](https://github.com/cbiffle/minimal-embedded-rust) the `panic!` is implemented as literally `loop {}` ([no, really!](https://github.com/cbiffle/minimal-embedded-rust/blob/master/src/main.rs)) 
-[I found out that the chip has a watchdog](#link-to-daiary-2017-12-27) and I thought that I might use it to reset the device on a panic
+In minimal-embedded-rust the `panic!` is implemented as literally `loop {}`.
+[I found out that the chip has a watchdog](https://github.com/awesomefireduck/dactyl-build/wiki/Diary#2017-12-27-research-the-curious-incident-of-the-whatchdog-in-the-night-time) and I thought that I might use it to reset the device on a panic
 
 #### Interrupt controller (3.2.2)
 Possibly use each keypress as interrupt. Works best if everything is functional.
