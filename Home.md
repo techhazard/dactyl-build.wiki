@@ -8,7 +8,6 @@ I want to have a curved keyboard at home, because I really like the [kinesis adv
 However, I do think that the advantage does not look very cool, but the dactyl does!
 Then I got numerous ideas to add to the base dactyl, such as bluetooth and RGB lighting.
 
-
 ## The desired features of the keyboard:
 - [dactyl shape](https://all3dp.com/wp-content/uploads/2016/02/dactyl_keyboard.jpg) (similar to the [kinesis advantage](https://www.kinesis-ergo.com/wp-content/uploads/2013/08/advantage-black.jpg); I have one at work)
 - [kennykaye's wrist rest](https://www.reddit.com/r/MechanicalKeyboards/comments/4xdxgz/modified_dactyl_in_progress/)
@@ -21,3 +20,5 @@ Then I got numerous ideas to add to the base dactyl, such as bluetooth and RGB l
 ### Other possible features
 - layout toggle (qwerty/dvorak/other?)
 - dual kb layout (two halves work independently)
+
+You can also check out [[the diary I'm keeping|Diary]] while I work on the project and [[several ideas about programming the keyboard|Programming]] I have. 
