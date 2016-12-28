@@ -40,17 +40,18 @@ use as much as possible to save power
 #### for debugging and testing
 - [ve3wwg/teensy3_qemu](https://github.com/ve3wwg/teensy3_qemu)
 - [snipsco/dinghy](https://github.com/snipsco/dinghy)
-- [thiagopnts/rustico](https://github.com/thiagopnts/rustico) (uses qemu, might be useful to look into)
+- [thiagopnts/rustico](https://github.com/thiagopnts/rustico) though x86, it uses qemu, so might be useful to look into
 
 #### to use
 - [japaric/m](https://github.com/japaric/m)
 - [rust-embedded/fixedvec-rs](https://github.com/rust-embedded/fixedvec-rs)
 - [japaric/alloc-cortex-m](https://github.com/japaric/alloc-cortex-m)
 - [alexchandel/keystroke-rs](https://github.com/alexchandel/keystroke-rs)
-
+- [alexchandel/keystroke-rs](https://github.com/alexchandel/keystroke-rs) check the pull-requests
+- [dcuddeback/libusb-rs](https://github.com/dcuddeback/libusb-rs) requires libusb, so that's a maybe
 
 #### using [the driver that ccMSC wrote for the Corsair keyboards](https://github.com/ccMSC/ckb).
-- [Geal/nom](https://github.com/Geal/nom) (might not work due to nostd)
+- [Geal/nom](https://github.com/Geal/nom) might not work due to nostd so I might need to fork and remove all std stuff (if any)
 
 #### porting keyboard driver/interface
 - [jameysharp/corrode](https://github.com/jameysharp/corrode)
