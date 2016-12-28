@@ -31,27 +31,29 @@ use as much as possible to save power
 
 ## Resources
 #### to build upon
-- https://github.com/cbiffle/minimal-embedded-rust
-- https://github.com/thiagopnts/rustico
-- https://github.com/hackndev/zinc
-- https://github.com/japaric/cortex-m-template
-- https://github.com/japaric/xargo
+- [cbiffle/minimal-embedded-rust](https://github.com/cbiffle/minimal-embedded-rust)
+- [thiagopnts/rustico](https://github.com/thiagopnts/rustico)
+- [hackndev/zinc](https://github.com/hackndev/zinc)
+- [japaric/cortex-m-template](https://github.com/japaric/cortex-m-template)
+- [japaric/xargo](https://github.com/japaric/xargo)
 
 #### for debugging and testing
-- https://github.com/ve3wwg/teensy3_qemu
-- https://github.com/snipsco/dinghy
-- https://github.com/thiagopnts/rustico (uses qemu, might be useful to look into)
+- [ve3wwg/teensy3_qemu](https://github.com/ve3wwg/teensy3_qemu)
+- [snipsco/dinghy](https://github.com/snipsco/dinghy)
+- [thiagopnts/rustico](https://github.com/thiagopnts/rustico) (uses qemu, might be useful to look into)
 
 #### to use
-- https://github.com/japaric/m
-- https://github.com/rust-embedded/fixedvec-rs
-- https://github.com/japaric/alloc-cortex-m
+- [japaric/m](https://github.com/japaric/m)
+- [rust-embedded/fixedvec-rs](https://github.com/rust-embedded/fixedvec-rs)
+- [japaric/alloc-cortex-m](https://github.com/japaric/alloc-cortex-m)
+- [alexchandel/keystroke-rs](https://github.com/alexchandel/keystroke-rs)
+
 
 #### using [the driver that ccMSC wrote for the Corsair keyboards](https://github.com/ccMSC/ckb).
-- https://github.com/Geal/nom (might not work due to nostd)
+- [Geal/nom](https://github.com/Geal/nom) (might not work due to nostd)
 
 #### porting keyboard driver/interface
-- https://github.com/jameysharp/corrode
+- [jameysharp/corrode](https://github.com/jameysharp/corrode)
 
 #### teensy 3 manual
 - reference manual: https://www.pjrc.com/teensy/K20P64M72SF1RM.pdf
