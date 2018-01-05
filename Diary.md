@@ -28,6 +28,10 @@ I've asked the author for help, but no response yet. I then forked it and starte
 
 Perhaps I'll ask the tockos community for some assistance.
 
+Misc Ideas:
+- put usb-hub between keyboard and pc instead of programming a hub controller myself
+- use RTC crystal (https://www.pjrc.com/teensy/td_libs_Time.html#teensy3) for accurate timing of e.g. keypress delays and LED timings
+
 [tockos]: https://github.com/helena-project/tock
 [tock for teensy 3.6]: https://github.com/shaneleonard/tock-teensy
 [tock for teensy 3.2]: https://github.com/techhazard/tock-teensy/tree/teensy-3-2
